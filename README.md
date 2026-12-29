@@ -1,6 +1,15 @@
 # NanoView
 
+[![Latest Release](https://img.shields.io/github/v/release/belstone-shop/nanoview?style=flat-square&color=5e9fe0)](https://github.com/belstone-shop/nanoview/releases/latest)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-2c2c2a?style=flat-square)](#)
+[![Installer Size](https://img.shields.io/badge/installer-3.6%20MB-5e9fe0?style=flat-square)](https://github.com/belstone-shop/nanoview/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
+
 A lightweight, fast Windows photo viewer & editor in the spirit of IrfanView — built with **Tauri v2**, **React**, **TypeScript**, and **Rust** (~3.6 MB installer). Available in **English and German** (auto-detected on first launch, switchable anytime in Settings).
+
+**[⬇ Download Latest Release (Windows x64)](https://github.com/belstone-shop/nanoview/releases/latest)**
+
+> _Screenshot coming soon — drop a capture into `docs/screenshot.png` and embed it here!_
 
 ## Highlights
 
