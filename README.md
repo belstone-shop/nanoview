@@ -1,71 +1,69 @@
 # NanoView
 
-Schlanker, schneller Windows Foto-Viewer & Editor im Geiste von IrfanView – gebaut mit **Tauri v2**, **React**, **TypeScript** und **Rust** (~3,6 MB Installer). **Verfügbar auf Deutsch & Englisch** (automatische Spracherkennung, jederzeit in den Einstellungen umschaltbar).
-
-> **English summary:** NanoView is a lightweight, fast Windows photo viewer & editor inspired by IrfanView. All viewing, cropping, adjustments, filters, printing, clipboard (`Ctrl+C`/`Ctrl+V`), multi-tab browsing, and exports (`JPG`/`PNG`/`WebP`/`TIFF`/`BMP`/`PDF`) run **100% locally and offline without any API key**. Optional AI image editing (powered by your own Gemini API key stored securely in Windows Credential Manager) is available in the *Repair* tab. No telemetry, no tracking. UI language auto-detects German/English and can be switched in **Settings**. Licensed under MIT.
+A lightweight, fast Windows photo viewer & editor in the spirit of IrfanView — built with **Tauri v2**, **React**, **TypeScript**, and **Rust** (~3.6 MB installer). Available in **English and German** (auto-detected on first launch, switchable anytime in Settings).
 
 ## Highlights
 
-- **Blitzschneller Viewer-Modus:** Startet ruhig und bildfüllend ohne ablenkende Leisten. Blättern im Ordner mit `←` / `→`, Mausrad-Zoom, Verschieben (Pan) bei Zoom > 100 %, Vollbild (`F11`), EXIF-Info (`i`) und Multi-Tab-Ansicht.
-- **Single-Instance:** Weitere Bilder per Doppelklick aus dem Explorer oder E-Mail-Programmen öffnen sich automatisch als neuer Tab im selben Fenster.
-- **Lokale Bildbearbeitung (100 % offline & kostenlos):**
-  - Interaktiver Zuschnittrahmen mit weißen L-Ecken, Drittel-Raster & Seitenverhältnis-Presets
-  - Begradigen, Drehen (90°), Spiegeln
-  - Belichtung, Helligkeit, Kontrast, Sättigung, Wärme, Klarheit/Schärfe (inkl. Doppelklick-Reset)
-  - 7 lokale Filter mit **Live-Vorschau-Thumbnails**
-- **Zwischenablage & Drucken:** `Strg+C` kopiert das Bild, `Strg+V` fügt Screenshots als neuen Tab ein, `Strg+P` druckt sauber nur das Bild.
-- **Speichern & Export:** `Strg+S` speichert direkt; `Strg+Umschalt+S` exportiert als **JPG, PNG, WebP, TIFF, BMP oder PDF** (inkl. optionaler Skalierung & Qualitätsregler).
-- **Optionale KI-Bearbeitung (Nano Banana / Gemini API):** Im Tab *Reparieren* (Hintergrund entfernen, Objekte wegretuschieren, Qualität/Licht verbessern, freie Prompts, `Auto`/`1K`/`2K`/`4K`).
+- **Fast, distraction-free Viewer mode:** Opens clean and focused on your photo. Browse folders with `←` / `→`, scroll-wheel zoom, click-and-drag panning when zoomed in (> 100%), fullscreen (`F11`), EXIF info (`i`), and multi-tab browsing.
+- **Single-instance tabs:** Double-clicking additional photos from Windows Explorer or email clients automatically opens them as new tabs inside the same window.
+- **100% local & offline editing (no API key required):**
+  - Interactive crop frame with slim white L-corner handles, rule-of-thirds grid, and aspect ratio presets
+  - Straighten, rotate (90°), and flip
+  - Exposure, brightness, contrast, saturation, warmth, and clarity/sharpness (double-click any slider or label to reset to 0)
+  - 7 local filters with **live preview thumbnails**
+- **Clipboard & Print:** `Ctrl+C` copies the current image, `Ctrl+V` pastes screenshots straight into a new tab, and `Ctrl+P` prints cleanly without UI chrome.
+- **Save & Export:** `Ctrl+S` saves directly to the open file; `Ctrl+Shift+S` exports as **JPG, PNG, WebP, TIFF, BMP, or PDF** (with optional resizing and quality slider).
+- **Optional AI editing (Nano Banana / Gemini API):** In the *Repair* tab — remove backgrounds, clean up distractions, enhance quality/daylight, or run custom prompts with selectable resolution (`Auto` / `1K` / `2K` / `4K`).
 
-## Funktioniert komplett ohne KI / ohne API-Key
+## Works completely offline without AI
 
-Alle Viewer-, Zuschnitt-, Filter-, Druck- und Exportfunktionen laufen **komplett lokal, offline und ohne API-Key**.
+All viewing, cropping, adjustment, filter, printing, clipboard, and export features run **100% locally, offline, and without any API key**.
 
-Falls du die optionalen KI-Funktionen nutzen möchtest:
-1. Öffne [Google AI Studio](https://aistudio.google.com/apikey) und erstelle einen eigenen Gemini API-Key.
-2. Klicke in NanoView oben rechts auf das **Zahnrad-Icon (Einstellungen)**.
-3. Füge den Key ein und klicke auf **Speichern** – er wird verschlüsselt im **Windows Credential Manager** abgelegt.
+If you want to use the optional AI features:
+1. Open [Google AI Studio](https://aistudio.google.com/apikey) and create a Gemini API key.
+2. In NanoView, click the **gear icon (Settings)** in the top right.
+3. Paste your key and click **Save** — it is stored encrypted in the **Windows Credential Manager**.
 
-## Datenschutz
+## Privacy
 
-Es werden **keine Daten gesammelt**, keine Telemetrie und kein Tracking durchgeführt. Deine Fotos verlassen deinen PC ausschließlich dann, wenn du aktiv eine KI-Aktion im Tab *Reparieren* startest (die API-Anfrage nutzt `store: false`).
+No telemetry, no tracking, and no data collection. Your photos only leave your PC when you actively trigger an AI action in the *Repair* tab (requests use `store: false`).
 
-## Windows SmartScreen-Hinweis
+## Windows SmartScreen Notice
 
-Da dies ein unsigniertes Open-Source-Release ist, kann Windows beim ersten Start des Installers eine **SmartScreen-Warnung** anzeigen. Klicke dort auf **„Weitere Informationen“ → „Trotzdem ausführen“**.
+Because this open-source release is unsigned, Windows may display a **SmartScreen warning** on first launch. Click **More info → Run anyway**.
 
-## Unterstützte Formate
+## Supported Formats
 
-`JPG` / `JPEG`, `PNG`, `WebP`, `TIFF` / `TIF`, `BMP`, `GIF`, `ICO` (Export zusätzlich als `PDF`).
+`JPG` / `JPEG`, `PNG`, `WebP`, `TIFF` / `TIF`, `BMP`, `GIF`, `ICO` (export also supports `PDF`).
 
-## Tastenkürzel
+## Keyboard Shortcuts
 
-| Taste | Aktion |
+| Shortcut | Action |
 |---|---|
-| `←` / `→` | Vorheriges / nächstes Bild im Ordner |
-| `Strg+O` | Bild(er) in neuen Tabs öffnen |
-| `Strg+W` | Aktiven Tab schließen |
-| `Strg+E` | Bearbeitungsleiste ein-/ausblenden |
-| `Strg+Z` / `Strg+Y` | Rückgängig / Wiederholen |
-| `Strg+S` | Änderungen direkt speichern |
-| `Strg+Umschalt+S` | Exportieren / Speichern unter |
-| `Strg+P` | Bild drucken |
-| `Strg+C` / `Strg+V` | Bild kopieren / aus Zwischenablage öffnen |
-| `Strg+0` / `+` / `-` | Zoom zurücksetzen / vergrößern / verkleinern |
-| `F11` | Vollbild umschalten |
-| `Esc` | Dialog schließen |
+| `←` / `→` | Previous / next image in folder |
+| `Ctrl+O` | Open image(s) in new tab(s) |
+| `Ctrl+W` | Close active tab |
+| `Ctrl+E` | Toggle edit sidebar |
+| `Ctrl+Z` / `Ctrl+Y` | Undo / Redo |
+| `Ctrl+S` | Save changes directly |
+| `Ctrl+Shift+S` | Export / Save as |
+| `Ctrl+P` | Print image |
+| `Ctrl+C` / `Ctrl+V` | Copy image / paste image into new tab |
+| `Ctrl+0` / `+` / `-` | Reset zoom / zoom in / zoom out |
+| `F11` | Toggle fullscreen |
+| `Esc` | Close dialog |
 
-## Selbst bauen
+## Building from Source
 
-Voraussetzungen: **Node.js**, **Rust** (`rustup`), **Visual Studio C++ Build Tools** (MSVC) und **Edge WebView2**.
+Prerequisites: **Node.js**, **Rust** (`rustup`), **Visual Studio C++ Build Tools** (MSVC), and **Edge WebView2**.
 
 ```bash
 npm install
 npm run tauri build
 ```
 
-Die fertigen Dateien landen unter `src-tauri/target/release/bundle/`.
+Built installers are placed in `src-tauri/target/release/bundle/`.
 
-## Lizenz
+## License
 
 [MIT License](LICENSE) © 2026 Milan Belic
