@@ -9,7 +9,11 @@ A lightweight, fast Windows photo viewer & editor in the spirit of IrfanView —
 
 **[⬇ Download Latest Release (Windows x64)](https://github.com/belstone-shop/nanoview/releases/latest)**
 
-> _Screenshot coming soon — drop a capture into `docs/screenshot.png` and embed it here!_
+## Screenshots
+
+![NanoView Crop Mode](docs/screenshot-crop.jpg)
+
+![NanoView Style Filters](docs/screenshot-style.jpg)
 
 ## Highlights
 
